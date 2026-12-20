@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "abidiff"
+version = "0.1.0"
+description = "Compare two contract ABIs and report the differences that break existing callers."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "bugshunter666" }]
+keywords = ["ethereum", "abi", "smart-contracts", "solidity", "upgrade"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Environment :: Console",
+]
+
+[project.scripts]
+abidiff = "abidiff.cli:main"
+
+[tool.setuptools]
+packages = ["abidiff"]
