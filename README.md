@@ -1,5 +1,7 @@
 # abidiff
 
+[![ci](https://github.com/bugshunter666/abidiff/actions/workflows/ci.yml/badge.svg)](https://github.com/bugshunter666/abidiff/actions/workflows/ci.yml)
+
 `pipx install git+https://github.com/bugshunter666/abidiff`
 
 There is no PyPI package. Install it from the repository, as above.
