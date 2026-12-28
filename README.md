@@ -4,7 +4,7 @@
 
 `pipx install git+https://github.com/bugshunter666/abidiff`
 
-There is no PyPI package. Install it from the repository, as above.
+Not on PyPI. Install from the repository:
 
 `abidiff` compares two contract ABIs and tells you which of the differences break something that was written against the old one.
 
