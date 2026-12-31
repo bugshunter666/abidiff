@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "abidiff"
-version = "0.1.0"
+version = "0.1.1"
 description = "Compare two contract ABIs and report the differences that break existing callers."
 readme = "README.md"
 requires-python = ">=3.10"
