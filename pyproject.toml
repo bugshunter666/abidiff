@@ -17,6 +17,9 @@ classifiers = [
   "Environment :: Console",
 ]
 
+[project.urls]
+Homepage = "https://github.com/bugshunter666/abidiff"
+
 [project.scripts]
 abidiff = "abidiff.cli:main"
 
